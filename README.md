@@ -1,5 +1,5 @@
 # MNISTfromscratch
-A handwritten digit classifier written with NumPy only. No ML frameworks.
+A handwritten digit classifier written withNumPyonly. NoMLframeworks.
 ##Run
 pipinstall-rrequirements.txt
 pythongrad_check.py #verify backpropagation
