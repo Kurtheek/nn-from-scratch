@@ -1,5 +1,5 @@
 # MNISTfromscratch
-A handwrittendigitclassifierwritten withNumPyonly.NoMLframeworks.
+A handwritten digit classifier written withNumPyonly. NoMLframeworks.
 ##Run
 pipinstall-rrequirements.txt
 pythongrad_check.py #verify backpropagation
